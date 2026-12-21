@@ -315,6 +315,23 @@ footer a:hover{color:var(--gold2)}
 @media(min-width:1600px){:root{--hh:76px}body{font-size:17px}.wrap{width:min(1360px,92%)}}
 @media(max-width:430px){.brand small{display:none}}@media(max-width:360px){.brand{font-size:13px}.brand img{width:38px;height:38px}}
 
+
+/* testimoni */
+.testi{background:linear-gradient(180deg,var(--cream),#fff)}
+.tgrid{display:flex;flex-wrap:wrap;justify-content:center;gap:16px}
+.tcard{position:relative;flex:0 1 360px;background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:24px 22px 20px;box-shadow:var(--shadow)}
+.tcard:before{content:"\201C";position:absolute;top:-6px;right:18px;font:800 72px/1 "Playfair Display",Georgia,serif;color:rgba(224,165,42,.25)}
+.tstars{color:var(--gold);font-size:17px;letter-spacing:2px}
+.tcard blockquote{font-size:15.5px;color:var(--ink);margin:10px 0 14px;font-style:italic}
+.twho{display:flex;align-items:center;gap:10px}
+.tav{width:40px;height:40px;border-radius:50%;display:grid;place-items:center;background:linear-gradient(135deg,var(--navy),var(--navy2));color:#fff;font-weight:800}
+.twho b{display:block;color:var(--navy);font-size:14.5px;line-height:1.2}
+.twho small{color:var(--mute);font-size:12.5px}
+.ttags{display:flex;flex-wrap:wrap;gap:5px;margin-top:12px}
+.ttags span{font-size:11.5px;font-weight:700;background:#eaf0fc;color:var(--navy2);padding:3px 9px;border-radius:999px}
+@media(max-width:640px){.tcard{padding:16px 14px}.tcard blockquote{font-size:13.5px;margin:6px 0 10px}.tstars{font-size:14px}.tav{width:34px;height:34px}.ttags span{font-size:10.5px}
+.tgrid.many{flex-wrap:nowrap;justify-content:flex-start;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;margin-inline:-14px;padding:6px 14px 10px}
+.tgrid.many>*{flex:0 0 82%;scroll-snap-align:center}}
 /* ===== Mobile elegan & ringkas (HP iOS/Android) ===== */
 .mini-inc{display:none}
 .terms-d summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center}
@@ -472,6 +489,7 @@ footer a:hover{color:var(--gold2)}
       <a href="#detail" data-go="bromo">Bromo</a>
       <a href="#detail" data-go="eo">Event</a>
       <a href="/hotel/">Hotel</a>
+      <a href="#testimoni">Testimoni</a>
       <a href="#profil">Profil</a>
     </nav>
     <div class="nav-r">
@@ -489,6 +507,7 @@ footer a:hover{color:var(--gold2)}
   <a href="#detail" data-go="catering">🍱 Catering</a>
   <a href="#detail" data-go="pijat">💆 Happy Reflexology</a>
   <a href="/hotel/">🏨 Pesan Hotel</a>
+  <a href="#testimoni">⭐ Testimoni</a>
   <a href="#profil">🏢 Profil Perusahaan</a>
   <a href="#cara">📝 Cara Pesan</a>
 </nav>
@@ -698,6 +717,14 @@ footer a:hover{color:var(--gold2)}
 </section>
 </div>
 
+<!-- TESTIMONI -->
+<section class="testi" id="testimoni">
+  <div class="wrap">
+    <div class="head" data-a="up"><span class="tag">Testimoni</span><h2 class="serif">Kata pelanggan kami</h2><p>Cerita tamu yang sudah liburan bersama kami.</p></div>
+    <div class="tgrid" id="tgrid"></div>
+  </div>
+</section>
+
 <!-- COMPANY PROFILE -->
 <section class="about" id="profil">
   <div class="wrap ab">
@@ -798,6 +825,14 @@ tierbar.addEventListener("click",e=>{const b=e.target.closest(".tier");if(!b)ret
 menus.addEventListener("click",e=>{const c=e.target.closest(".mc");if(!c)return;cK=c.dataset.k;menus.querySelectorAll(".mc").forEach(m=>m.classList.toggle("on",m===c));updCater(1)});
 $("#cQty").addEventListener("input",()=>updCater(1));
 drawMenus();
+
+/* testimoni: tambah pelanggan baru di sini */
+const TESTI=[
+ {nama:"Ema",kota:"Lampung",bintang:5,layanan:["Jeep","Bromo","Tiket JTP 1","Catering"],teks:"Sangat puas dan nyaman. Tiketnya juga dapat diskon!"}
+];
+const tg=document.getElementById("tgrid");
+tg.classList.toggle("many",TESTI.length>1);
+tg.innerHTML=TESTI.map((t,i)=>`<div class="tcard" data-a="up" style="--d:${i*.08}s"><div class="tstars" aria-label="${t.bintang} bintang">${"★".repeat(t.bintang)}${"☆".repeat(5-t.bintang)}</div><blockquote>${t.teks}</blockquote><div class="twho"><div class="tav">${t.nama[0]}</div><div><b>${t.nama}</b><small>${t.kota}</small></div></div><div class="ttags">${t.layanan.map(x=>`<span>${x}</span>`).join("")}</div></div>`).join("");
 
 /* reveal */
 const io="IntersectionObserver" in window?new IntersectionObserver(es=>es.forEach(en=>{if(en.isIntersecting){en.target.classList.add("in");io.unobserve(en.target)}}),{threshold:.1,rootMargin:"0px 0px -40px 0px"}):null;
