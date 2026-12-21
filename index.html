@@ -828,11 +828,12 @@ drawMenus();
 
 /* testimoni: tambah pelanggan baru di sini */
 const TESTI=[
- {nama:"Ema",kota:"Lampung",bintang:5,layanan:["Jeep","Bromo","Tiket JTP 1","Catering"],teks:"Sangat puas dan nyaman. Tiketnya juga dapat diskon!"}
+ {nama:"Ema",kota:"Lampung",bintang:5,layanan:["Jeep","Bromo","Tiket JTP 1","Catering"],teks:"Sangat puas dan nyaman. Tiketnya juga dapat diskon!"},
+ {nama:"Dedik",kota:"Jawa Barat",bintang:0,layanan:["Wisata Batu","Malang","Bromo","Tiket"],teks:"Terima kasih, wisata ke Batu, Malang & Bromo dibantu Mas Happy. Liburan lebih nyaman dan terasa nikmat, dapat potongan tiket juga!"}
 ];
 const tg=document.getElementById("tgrid");
 tg.classList.toggle("many",TESTI.length>1);
-tg.innerHTML=TESTI.map((t,i)=>`<div class="tcard" data-a="up" style="--d:${i*.08}s"><div class="tstars" aria-label="${t.bintang} bintang">${"★".repeat(t.bintang)}${"☆".repeat(5-t.bintang)}</div><blockquote>${t.teks}</blockquote><div class="twho"><div class="tav">${t.nama[0]}</div><div><b>${t.nama}</b><small>${t.kota}</small></div></div><div class="ttags">${t.layanan.map(x=>`<span>${x}</span>`).join("")}</div></div>`).join("");
+tg.innerHTML=TESTI.map((t,i)=>`<div class="tcard" data-a="up" style="--d:${i*.08}s">${t.bintang?`<div class="tstars" aria-label="${t.bintang} bintang">${"★".repeat(t.bintang)}${"☆".repeat(5-t.bintang)}</div>`:""}<blockquote>${t.teks}</blockquote><div class="twho"><div class="tav">${t.nama[0]}</div><div><b>${t.nama}</b><small>${t.kota}</small></div></div><div class="ttags">${t.layanan.map(x=>`<span>${x}</span>`).join("")}</div></div>`).join("");
 
 /* reveal */
 const io="IntersectionObserver" in window?new IntersectionObserver(es=>es.forEach(en=>{if(en.isIntersecting){en.target.classList.add("in");io.unobserve(en.target)}}),{threshold:.1,rootMargin:"0px 0px -40px 0px"}):null;
