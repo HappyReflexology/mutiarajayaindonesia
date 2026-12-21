@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pesan Hotel Batu, Malang & Bromo — PT Mutiara Jaya Indonesia</title>
+<meta name="description" content="Cari dan pesan hotel di Kota Batu, Malang, dan Bromo untuk keluarga maupun rombongan bersama PT Mutiara Jaya Indonesia.">
+<meta property="og:title" content="Pesan Hotel Batu, Malang & Bromo — Mutiara Jaya Indonesia">
+<meta property="og:description" content="Hotel untuk keluarga & rombongan di Batu, Malang, dan Bromo.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@700;800&display=swap" rel="stylesheet">
+<style>
+  :root{--navy:#0f2a6b;--navy2:#1d3f99;--deep:#081a45;--gold:#e0a52a;--gold2:#f7d070;--cream:#fbf8f1;--ink:#18202f;--mute:#5d6678;--line:#e8e2d4;--green:#1f6b45;--wa:#1faf57}
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{font-family:"Plus Jakarta Sans",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--cream);color:var(--ink);line-height:1.55}
+  a{color:inherit}
+  .wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+  header{position:sticky;top:0;z-index:10;background:rgba(8,26,69,.96);backdrop-filter:blur(6px)}
+  .nav{display:flex;align-items:center;justify-content:space-between;height:64px}
+  .brand{color:#fff;text-decoration:none;font-weight:800;letter-spacing:.02em}
+  .brand span{color:var(--gold2)}
+  .back{color:#fff;opacity:.85;text-decoration:none;font-size:.9rem}
+  .hero{background:radial-gradient(1200px 500px at 80% -10%,var(--navy2),transparent),linear-gradient(160deg,var(--deep),var(--navy));color:#fff;padding:56px 0 120px}
+  .eyebrow{display:inline-block;background:rgba(224,165,42,.18);color:var(--gold2);font-weight:700;font-size:.78rem;letter-spacing:.12em;text-transform:uppercase;padding:6px 12px;border-radius:999px}
+  h1{font-family:"Playfair Display",Georgia,serif;font-size:clamp(2rem,4.6vw,3.2rem);line-height:1.15;margin:16px 0 12px;max-width:760px}
+  .hero p{max-width:620px;opacity:.88}
+  .panel{background:#fff;border-radius:22px;box-shadow:0 18px 50px rgba(8,26,69,.18);padding:24px;margin-top:-84px;position:relative}
+  .panel h2{font-size:1.05rem;margin-bottom:14px;color:var(--navy)}
+  form{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:12px}
+  label{min-width:0;display:flex;flex-direction:column;font-size:.75rem;font-weight:700;color:var(--mute);text-transform:uppercase;letter-spacing:.05em;gap:6px}
+  .c2{grid-column:span 2}.c1{grid-column:span 1}.c3{grid-column:span 3}.c6{grid-column:span 6}
+  input,select,textarea{font:inherit;font-size:.95rem;color:var(--ink);text-transform:none;letter-spacing:0;font-weight:500;border:1.5px solid var(--line);border-radius:12px;padding:11px 12px;background:#fff;width:100%}
+  input:focus,select:focus,textarea:focus{outline:none;border-color:var(--gold)}
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;border:0;cursor:pointer;font:inherit;font-weight:800;border-radius:14px;padding:14px 20px;text-decoration:none}
+  .btn-gold{background:linear-gradient(135deg,var(--gold),var(--gold2));color:var(--deep)}
+  .btn-wa{background:var(--wa);color:#fff}
+  .note{font-size:.8rem;color:var(--mute);margin-top:12px}
+  .err{color:#b3261e;font-size:.85rem;margin-top:8px;min-height:1.2em}
+  section{padding:56px 0}
+  .sec-t{font-family:"Playfair Display",Georgia,serif;font-size:clamp(1.5rem,3vw,2.1rem);color:var(--navy);margin-bottom:8px}
+  .sec-s{color:var(--mute);margin-bottom:26px;max-width:640px}
+  .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+  .card{background:#fff;border:1px solid var(--line);border-radius:18px;padding:22px}
+  .card .ic{font-size:1.6rem}
+  .card h3{font-size:1.02rem;margin:10px 0 6px;color:var(--navy)}
+  .card p{font-size:.9rem;color:var(--mute)}
+  .area{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+  .area .card{cursor:pointer;transition:transform .15s,border-color .15s}
+  .area .card:hover{transform:translateY(-3px);border-color:var(--gold)}
+  .steps{counter-reset:s;display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+  .step{background:#fff;border-radius:16px;padding:18px;border:1px solid var(--line)}
+  .step:before{counter-increment:s;content:counter(s);display:grid;place-items:center;width:32px;height:32px;border-radius:50%;background:var(--navy);color:var(--gold2);font-weight:800;margin-bottom:10px}
+  .step b{display:block;color:var(--navy);margin-bottom:4px}
+  .step span{font-size:.88rem;color:var(--mute)}
+  .cta{background:linear-gradient(135deg,var(--deep),var(--navy));color:#fff;border-radius:22px;padding:34px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:18px}
+  .cta h3{font-family:"Playfair Display",Georgia,serif;font-size:1.6rem}
+  footer{text-align:center;font-size:.82rem;color:var(--mute);padding:30px 0 40px}
+  #results{display:none;margin-top:20px}
+  .res{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+  .res .card img{width:100%;height:150px;object-fit:cover;border-radius:12px;margin-bottom:10px}
+  .price{font-weight:800;color:var(--navy);margin-top:6px}
+  @media(max-width:820px){
+    form{grid-template-columns:repeat(2,minmax(0,1fr))}
+    .panel{padding:18px}
+    .back .t{display:none}
+    .c1,.c2,.c3{grid-column:span 1}.c6,.wide{grid-column:span 2}
+    .grid,.area,.res{grid-template-columns:1fr}
+    .steps{grid-template-columns:1fr 1fr}
+  }
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="/">PT Mutiara Jaya <span>Indonesia</span></a>
+    <a class="back" href="/">← <span class="t">Kembali ke </span>Beranda</a>
+  </div>
+</header>
+
+<div class="hero">
+  <div class="wrap">
+    <span class="eyebrow">Hotel · Batu · Malang · Bromo</span>
+    <h1>Pesan hotel untuk keluarga & rombongan, sekali chat beres</h1>
+    <p>Isi tanggal dan jumlah tamu, tim kami carikan pilihan hotel terbaik sesuai budget, termasuk untuk rombongan sekolah, kantor, dan keluarga besar.</p>
+  </div>
+</div>
+
+<main class="wrap">
+  <div class="panel">
+    <h2>Cari hotel</h2>
+    <form id="f" novalidate>
+      <label class="c2">Destinasi
+        <select name="dest" id="dest">
+          <option>Kota Batu</option>
+          <option>Kota Malang</option>
+          <option>Bromo (Tosari / Cemoro Lawang)</option>
+        </select>
+      </label>
+      <label class="c1">Check-in<input type="date" name="ci" id="ci" required></label>
+      <label class="c1">Check-out<input type="date" name="co" id="co" required></label>
+      <label class="c1">Kamar<input type="number" name="rooms" id="rooms" min="1" value="1"></label>
+      <label class="c1">Tamu dewasa<input type="number" name="adults" id="adults" min="1" value="2"></label>
+      <label class="c2">Budget per malam
+        <select name="budget" id="budget">
+          <option>Bebas</option>
+          <option>&lt; Rp300.000</option>
+          <option>Rp300.000 – Rp600.000</option>
+          <option>Rp600.000 – Rp1.000.000</option>
+          <option>&gt; Rp1.000.000</option>
+        </select>
+      </label>
+      <label class="c1">Anak<input type="number" name="kids" id="kids" min="0" value="0"></label>
+      <label class="c3 wide">Catatan (opsional)<input type="text" name="note" id="note" placeholder="Contoh: dekat Jatim Park, ada kolam renang, butuh 10 kamar"></label>
+      <div class="c6 wide"><button class="btn btn-gold" type="submit" id="go">🔎 Cari & pesan hotel</button></div>
+    </form>
+    <div class="err" id="err" role="alert"></div>
+    <div id="results"><div class="res" id="resList"></div></div>
+    <p class="note" id="modeNote">Pilihan hotel dan harga dikirim tim kami lewat WhatsApp. Gratis konsultasi, tanpa biaya tambahan.</p>
+  </div>
+
+  <section>
+    <h2 class="sec-t">Area favorit</h2>
+    <p class="sec-s">Pilih area, lalu lengkapi tanggal di atas.</p>
+    <div class="area">
+      <div class="card" data-dest="Kota Batu"><div class="ic">🎢</div><h3>Kota Batu</h3><p>Dekat Jatim Park 1–3, Museum Angkut, BNS, Alun-Alun Batu.</p></div>
+      <div class="card" data-dest="Kota Malang"><div class="ic">🏙️</div><h3>Kota Malang</h3><p>Akses stasiun & bandara, cocok untuk transit rombongan.</p></div>
+      <div class="card" data-dest="Bromo (Tosari / Cemoro Lawang)"><div class="ic">🌋</div><h3>Bromo</h3><p>Menginap dekat titik sunrise sebelum trip jeep.</p></div>
+    </div>
+  </section>
+
+  <section>
+    <h2 class="sec-t">Kenapa pesan lewat Mutiara Jaya</h2>
+    <p class="sec-s">Satu tim lokal di Kota Batu untuk hotel, tiket wisata, transport, dan acara.</p>
+    <div class="grid">
+      <div class="card"><div class="ic">👨‍👩‍👧‍👦</div><h3>Spesialis rombongan</h3><p>Butuh banyak kamar di tanggal ramai? Kami bantu atur sekaligus dalam satu pesanan.</p></div>
+      <div class="card"><div class="ic">🎟️</div><h3>Bisa satu paket</h3><p>Gabungkan hotel dengan tiket Jatim Park, Trip Bromo, catering, atau dokumentasi.</p></div>
+      <div class="card"><div class="ic">💬</div><h3>Dilayani manusia</h3><p>Respon cepat lewat WhatsApp, termasuk saat ada perubahan jadwal.</p></div>
+    </div>
+  </section>
+
+  <section>
+    <h2 class="sec-t">Cara pesan</h2>
+    <div class="steps">
+      <div class="step"><b>Isi pencarian</b><span>Destinasi, tanggal, jumlah kamar & tamu.</span></div>
+      <div class="step"><b>Terima pilihan</b><span>Kami kirim beberapa hotel sesuai budget.</span></div>
+      <div class="step"><b>Konfirmasi</b><span>Pilih hotel, lakukan pembayaran.</span></div>
+      <div class="step"><b>Voucher terkirim</b><span>Bukti pemesanan dikirim ke WhatsApp/email.</span></div>
+    </div>
+  </section>
+
+  <section>
+    <div class="cta">
+      <div><h3>Butuh hotel untuk rombongan?</h3><p style="opacity:.85">Ceritakan kebutuhan Anda, kami siapkan penawarannya.</p></div>
+      <a class="btn btn-wa" id="ctaWa" href="#" target="_blank" rel="noopener">💬 Chat WhatsApp</a>
+    </div>
+  </section>
+</main>
+
+<footer>
+  © <span id="yr"></span> PT Mutiara Jaya Indonesia · Kota Batu, Jawa Timur · <a href="/">mutiarajayaindonesia.com</a>
+</footer>
+
+<script>
+/* ================= PENGATURAN =================
+   API_BASE kosong  -> pencarian dikirim ke WhatsApp (mode sekarang).
+   API_BASE terisi  -> pencarian memanggil backend yang terhubung ke
+                       Traveloka Partners Network (LOKA API), diisi setelah
+                       kredensial dari Traveloka diterbitkan.
+   Kunci rahasia API TIDAK BOLEH ditaruh di file ini.
+================================================= */
+var API_BASE = "";
+var WA = "6285758728198";
+
+function wa(t){return "https://wa.me/"+WA+"?text="+encodeURIComponent(t);}
+function $(id){return document.getElementById(id);}
+function fmt(d){if(!d)return"-";var p=d.split("-");return p[2]+"/"+p[1]+"/"+p[0];}
+
+(function init(){
+  var t=new Date(),t2=new Date(Date.now()+864e5);
+  function iso(x){return x.toISOString().slice(0,10);}
+  $("ci").min=iso(t);$("co").min=iso(t2);
+  $("yr").textContent=t.getFullYear();
+  $("ctaWa").href=wa("Halo Mutiara Jaya, saya butuh hotel untuk rombongan. Jumlah peserta: ... Tanggal: ...");
+  document.querySelectorAll(".area .card").forEach(function(c){
+    c.addEventListener("click",function(){
+      $("dest").value=c.getAttribute("data-dest");
+      $("ci").focus();window.scrollTo({top:0,behavior:"smooth"});
+    });
+  });
+  $("ci").addEventListener("change",function(){
+    if($("ci").value){var n=new Date($("ci").value);n.setDate(n.getDate()+1);$("co").min=iso(n);
+      if(!$("co").value||$("co").value<=$("ci").value)$("co").value=iso(n);}
+  });
+  if(API_BASE){$("modeNote").textContent="Harga dan ketersediaan real-time. Pembayaran aman.";}
+})();
+
+$("f").addEventListener("submit",function(e){
+  e.preventDefault();
+  var ci=$("ci").value,co=$("co").value;
+  if(!ci||!co){$("err").textContent="Isi tanggal check-in dan check-out dulu.";return;}
+  if(co<=ci){$("err").textContent="Tanggal check-out harus setelah check-in.";return;}
+  $("err").textContent="";
+  if(API_BASE){searchApi();return;}
+  var msg="Halo Mutiara Jaya, saya mau pesan hotel:\n"+
+    "• Destinasi: "+$("dest").value+"\n"+
+    "• Check-in: "+fmt(ci)+"\n• Check-out: "+fmt(co)+"\n"+
+    "• Kamar: "+$("rooms").value+"\n• Dewasa: "+$("adults").value+" · Anak: "+$("kids").value+"\n"+
+    "• Budget/malam: "+$("budget").value+
+    ($("note").value?"\n• Catatan: "+$("note").value:"");
+  window.open(wa(msg),"_blank","noopener");
+});
+
+/* Dipakai setelah backend aktif. Backend mengembalikan:
+   [{name, area, image, price, currency, bookUrl}] */
+function searchApi(){
+  var q=new URLSearchParams({dest:$("dest").value,checkIn:$("ci").value,checkOut:$("co").value,
+    rooms:$("rooms").value,adults:$("adults").value,children:$("kids").value});
+  $("go").disabled=true;$("go").textContent="Mencari...";
+  fetch(API_BASE+"/search?"+q).then(function(r){if(!r.ok)throw 0;return r.json();})
+  .then(function(list){
+    var box=$("resList");box.innerHTML="";
+    if(!list.length){$("err").textContent="Belum ada kamar tersedia untuk tanggal ini. Coba tanggal lain atau chat kami.";return;}
+    list.forEach(function(h){
+      var c=document.createElement("div");c.className="card";
+      c.innerHTML=(h.image?'<img alt="" loading="lazy">':"")+"<h3></h3><p></p><div class=price></div>";
+      if(h.image)c.querySelector("img").src=h.image;
+      c.querySelector("h3").textContent=h.name;c.querySelector("p").textContent=h.area||"";
+      c.querySelector(".price").textContent=(h.currency||"Rp")+" "+Number(h.price).toLocaleString("id-ID")+" / malam";
+      var a=document.createElement("a");a.className="btn btn-gold";a.style.marginTop="10px";a.textContent="Pesan";
+      a.href=h.bookUrl||wa("Halo, saya mau pesan "+h.name+" "+fmt($("ci").value)+"–"+fmt($("co").value));
+      c.appendChild(a);box.appendChild(c);
+    });
+    $("results").style.display="block";
+  }).catch(function(){$("err").textContent="Pencarian sedang gangguan. Silakan chat WhatsApp kami.";})
+  .finally(function(){$("go").disabled=false;$("go").textContent="🔎 Cari & pesan hotel";});
+}
+</script>
+</body>
+</html>
