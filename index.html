@@ -93,11 +93,11 @@ header.sc{box-shadow:0 6px 24px rgba(15,42,107,.10)}
 
 .logo-card{position:relative;justify-self:center;width:min(380px,100%);aspect-ratio:1;display:grid;place-items:center}
 .logo-card .ring{position:absolute;inset:0;border-radius:50%;border:2px dashed rgba(247,208,112,.5);animation:spin 40s linear infinite}
-.logo-card .ring.r2{inset:9%;border:1px solid rgba(255,255,255,.18);animation-duration:28s;animation-direction:reverse}
+.logo-card .ring.r2{inset:11%;border:1px solid rgba(255,255,255,.18);animation-duration:28s;animation-direction:reverse}
 .logo-card .ring .dot{position:absolute;top:-7px;left:50%;width:14px;height:14px;border-radius:50%;background:var(--gold2);box-shadow:0 0 16px var(--gold2)}
 @keyframes spin{to{transform:rotate(360deg)}}
-.logo-card .disc{width:74%;aspect-ratio:1;border-radius:50%;background:#fff;display:grid;place-items:center;box-shadow:0 30px 60px rgba(0,0,0,.35),0 0 0 8px rgba(255,255,255,.12);animation:float 5s ease-in-out infinite;overflow:hidden}
-.logo-card .disc img{width:72%;height:auto}
+.logo-card .disc{width:62%;aspect-ratio:1;border-radius:50%;background:#fff;display:grid;place-items:center;box-shadow:0 30px 60px rgba(0,0,0,.35),0 0 0 8px rgba(255,255,255,.12);animation:float 5s ease-in-out infinite;overflow:hidden}
+.logo-card .disc img{width:64%;height:auto}
 @keyframes float{50%{transform:translateY(-14px)}}
 .chip{position:absolute;background:#fff;color:var(--navy);font-weight:700;font-size:12.5px;padding:8px 12px;border-radius:12px;box-shadow:0 10px 24px rgba(0,0,0,.2);display:flex;gap:6px;align-items:center;animation:float 6s ease-in-out infinite}
 .chip.c1{top:10%;left:-4%}.chip.c2{bottom:14%;right:-6%;animation-delay:1.5s}.chip.c3{bottom:2%;left:4%;animation-delay:3s}
@@ -356,7 +356,7 @@ footer a:hover{color:var(--gold2)}
 
   /* hero */
   .hero .wrap{padding:18px 0 78px;gap:10px}
-  .logo-card{width:128px}
+  .logo-card{width:156px}
   .logo-card .disc{box-shadow:0 14px 30px rgba(0,0,0,.35),0 0 0 5px rgba(255,255,255,.12)}
   .chip{display:none}
   .eyebrow{font-size:10.5px;padding:5px 11px}
@@ -829,9 +829,9 @@ drawMenus();
 /* testimoni: tambah pelanggan baru di sini */
 const TESTI=[
  {nama:"Ema",kota:"Lampung",bintang:5,layanan:["Jeep","Bromo","Tiket JTP 1","Catering"],teks:"Sangat puas dan nyaman. Tiketnya juga dapat diskon!"},
- {nama:"Dedik",kota:"Jawa Barat",bintang:0,layanan:["Wisata Batu","Malang","Bromo","Tiket"],teks:"Terima kasih, wisata ke Batu, Malang & Bromo dibantu Mas Happy. Liburan lebih nyaman dan terasa nikmat, dapat potongan tiket juga!"},
- {nama:"Garuda Wisata",kota:"Lampung",bintang:0,layanan:[],teks:"Josss! Layanan dari Mr Happy sangat rekomendasi."},
- {nama:"Rehan",kota:"Pelangi Wisata",bintang:0,layanan:["Jeep Coban Talun","3 kloter"],teks:"Ngejeep 3 kloter offroad Coban Talun, tidak mengecewakan!"}
+ {nama:"Dedik",kota:"Jawa Barat",bintang:5,layanan:["Wisata Batu","Malang","Bromo","Tiket"],teks:"Terima kasih, wisata ke Batu, Malang & Bromo dibantu Mas Happy. Liburan lebih nyaman dan terasa nikmat, dapat potongan tiket juga!"},
+ {nama:"Toat",kota:"Garuda Wisata · Lampung",bintang:5,layanan:[],teks:"Josss! Layanan dari Mr Happy sangat rekomendasi."},
+ {nama:"Rehan",kota:"Pelangi Wisata",bintang:5,layanan:["Jeep Coban Talun","3 kloter"],teks:"Ngejeep 3 kloter offroad Coban Talun, tidak mengecewakan!"}
 ];
 const tg=document.getElementById("tgrid");
 tg.classList.toggle("many",TESTI.length>1);
