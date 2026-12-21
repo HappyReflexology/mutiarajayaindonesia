@@ -314,6 +314,152 @@ footer a:hover{color:var(--gold2)}
 /* large screens */
 @media(min-width:1600px){:root{--hh:76px}body{font-size:17px}.wrap{width:min(1360px,92%)}}
 @media(max-width:430px){.brand small{display:none}}@media(max-width:360px){.brand{font-size:13px}.brand img{width:38px;height:38px}}
+
+/* ===== Mobile elegan & ringkas (HP iOS/Android) ===== */
+.mini-inc{display:none}
+.terms-d summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center}
+.terms-d summary::-webkit-details-marker{display:none}
+.terms-d summary:after{content:"＋";color:var(--gold);font-weight:800}
+.terms-d[open] summary:after{content:"－"}
+.terms-d ol{margin-top:10px}
+@media(max-width:640px){
+  :root{--hh:56px;--pad:34px;--r:14px}
+  body{font-size:14px;line-height:1.5}
+  .wrap{width:calc(100% - 28px)}
+  .brand{font-size:13.5px;gap:8px}.brand img{width:36px;height:36px;border-radius:8px}
+  .nav-r .btn{padding:9px}.burger{width:38px;height:38px}.burger i{left:10px;top:18px}
+  .btn{padding:10px 16px;font-size:13.5px}
+  .btn svg{width:16px;height:16px}
+  .card{padding:14px;box-shadow:0 6px 18px rgba(15,42,107,.08)}
+  h4{margin:10px 0 6px;font-size:11px}
+  .note{font-size:12px}
+  .pill{font-size:10.5px;padding:3px 9px}
+  .price{font-size:20px}.price small{font-size:11.5px}
+  .mb{margin-bottom:12px}
+
+  /* hero */
+  .hero .wrap{padding:18px 0 78px;gap:10px}
+  .logo-card{width:128px}
+  .logo-card .disc{box-shadow:0 14px 30px rgba(0,0,0,.35),0 0 0 5px rgba(255,255,255,.12)}
+  .chip{display:none}
+  .eyebrow{font-size:10.5px;padding:5px 11px}
+  .hero h1{font-size:24px;margin:10px 0 8px}
+  .lead{font-size:13.5px}
+  .cta{margin-top:16px;gap:8px;flex-wrap:nowrap}
+  .cta .btn{flex:1 1 0;padding:11px 10px;font-size:13px}
+  .stats{margin-top:16px;gap:0;justify-content:space-between;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.14);border-radius:14px;padding:10px 6px}
+  .stats>div{flex:1;text-align:center}
+  .stats b{font-size:17px}.stats>div>span{font-size:10.5px}
+  .sun{width:110px;top:20px;right:4%}
+  .mtn svg{height:60px!important}
+  .marquee{padding:9px 0}.track{font-size:12px;gap:26px}
+
+  /* section heads */
+  .head{margin-bottom:16px}
+  .head h2,.ab h2{font-size:22px;margin:4px 0 4px}
+  .head p{font-size:13px}
+  .tag{font-size:10.5px;letter-spacing:1.6px}
+
+  /* layanan: 2 kolom ringkas */
+  .grid7{grid-template-columns:1fr 1fr;gap:8px}
+  .svc{padding:12px;display:grid;grid-template-columns:34px 1fr;column-gap:9px;align-items:center;box-shadow:0 4px 14px rgba(15,42,107,.08)}
+  .svc .ic{width:34px;height:34px;border-radius:10px;font-size:18px;margin:0;grid-row:span 2}
+  .svc h3{font-size:12.8px;line-height:1.25}
+  .svc p,.svc:after{display:none}
+  .svc .from{margin-top:3px;font-size:10.5px;padding:2px 7px;justify-self:start}
+  .svc:last-child{grid-column:1/-1}
+
+  /* tabs */
+  .tabs{padding:7px 0}
+  .tab{padding:7px 12px;font-size:12.5px}
+  .panel{padding-top:18px}
+  .ptitle{margin-bottom:12px;gap:4px}
+  .ptitle h2{font-size:21px;margin-top:4px}
+  .ptitle p{font-size:12.5px}
+
+  /* carousel geser untuk daftar kartu */
+  .xs{display:flex!important;gap:10px;overflow-x:auto;scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch;scrollbar-width:none;margin-inline:-14px;padding:14px 14px 10px}
+  .xs::-webkit-scrollbar{display:none}
+  .xs>*{flex:0 0 78%;scroll-snap-align:center}
+  .swipe{display:block;font-size:11px;color:var(--mute);text-align:right;margin:-2px 0 4px}
+
+  /* travel */
+  ul.pin{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;gap:6px;margin-inline:-2px}
+  ul.pin::-webkit-scrollbar{display:none}
+  ul.pin li{flex:none;font-size:11px;padding:4px 9px}
+  #p-travel>.card:first-of-type .cols{grid-template-columns:1fr;gap:0}
+  #p-travel>.card:first-of-type ul.chk{grid-template-columns:1fr 1fr;font-size:12px;gap:3px}
+  .opts{grid-template-columns:1fr 1fr;gap:8px;margin-top:12px}
+  .opt{padding:10px 8px;gap:5px;border-radius:12px}
+  .opt .btn{padding:8px 10px;font-size:12px;width:100%}
+  .trip{gap:0}
+  .banner{border-radius:14px 14px 0 0;padding:14px}
+  .banner h3{font-size:19px;margin:6px 0 0}
+  .banner p{font-size:12.5px}
+  .banner h4:last-of-type,.banner ul.chk{display:none}
+  .mini-inc{display:block;font-size:11.5px;opacity:.9;margin-top:8px}
+  .badge{font-size:11.5px;padding:3px 9px}
+  .trip .calc{border-radius:0 0 14px 14px;border-top:0}
+  .calc label{font-size:11.5px}
+  select,input{padding:10px 12px;font-size:16px}
+  .result{margin:10px 0;padding:10px 12px}
+  .result .v{font-size:21px}.result .s{font-size:11.5px}
+  ul.chk{font-size:12.5px}
+  ul.chk li{padding-left:20px}ul.chk li:before{width:13px;height:13px;top:3px;background-size:10px}
+  .cars{grid-template-columns:repeat(3,1fr);gap:6px}
+  .car{padding:8px 4px}.car .e{font-size:24px}.car b{font-size:10.5px;line-height:1.25}
+  .car .price{font-size:13px!important}
+  ol.terms{font-size:11.5px}
+
+  /* catering */
+  .tierbar{flex-wrap:nowrap;gap:6px;margin-bottom:10px}
+  .tier{flex:1;padding:8px 2px;font-size:12px;border-radius:10px}
+  .menus{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;gap:10px;margin-inline:-14px;padding:4px 14px 10px}
+  .menus::-webkit-scrollbar{display:none}
+  .mc{flex:0 0 62%;scroll-snap-align:center;padding:12px}
+  .mc h5{font-size:14px}.mc ul{font-size:12px}
+  .order{gap:8px;margin-top:10px}
+  .order .result .v{font-size:20px}
+
+  /* pijat */
+  .mpk .dur{font-size:12.5px;margin:0 0 4px}
+  .mpk h3{font-size:16px;margin-top:6px!important}
+  .mpk .btn{margin-top:10px!important}
+  .mpk.best:before{font-size:9.5px;top:-9px}
+  .perks{grid-template-columns:1fr 1fr;gap:6px;margin-top:10px}
+  .perk{padding:8px;gap:7px;border-radius:10px}
+  .perk span{font-size:18px}.perk b{font-size:11.8px;line-height:1.25}.perk small{font-size:10.5px;line-height:1.3;display:block}
+
+  /* tiket/sewa/villa */
+  .ask{gap:6px}
+  .ask .big{font-size:28px}
+  .ask h3{font-size:16px}
+  .ask .btn{padding:8px 14px;font-size:12.5px}
+
+  /* profil */
+  .ab{gap:14px}
+  .ab-logo{max-width:150px;padding:10px;border-radius:18px;margin:0 auto}
+  .ab p{font-size:13px;margin-bottom:6px}
+  .vm{grid-template-columns:1fr 1fr;gap:8px;margin:10px 0}
+  .vm div{padding:9px 10px}.vm span{font-size:12px}
+  .bidang{gap:5px}.bidang span{font-size:11px;padding:4px 9px}
+
+  /* cara pesan & kenapa kami */
+  .steps{grid-template-columns:repeat(3,1fr);gap:8px}
+  .step{padding:22px 8px 10px;text-align:center}
+  .step:before{width:28px;height:28px;top:-12px;left:50%;transform:translateX(-50%);font-size:13px}
+  .step b{font-size:12.5px;margin:0 0 2px}.step p{font-size:11px}
+  .whys{grid-template-columns:1fr 1fr;gap:8px}
+  .whys div{padding:12px}
+  .whys span{font-size:22px}.whys b{font-size:13px;margin:4px 0 2px}.whys p{font-size:11.5px}
+
+  .final{padding:26px 16px}
+  .final h2{font-size:21px}.final p{font-size:13px;margin-bottom:14px}
+  footer{padding:28px 0 90px;font-size:12.5px}
+  .fgrid{gap:14px}
+  .float-wa{width:52px;height:52px}.float-wa svg{width:28px;height:28px}
+  .totop{bottom:80px;width:38px;height:38px}
+}
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important}[data-a],.in-1,.in-2,.in-3,.in-4,.in-5,.in-6,.mc{opacity:1;transform:none}}
 </style>
 </head>
@@ -450,9 +596,9 @@ footer a:hover{color:var(--gold2)}
       <a href="#" class="btn btn-wa wa" data-msg="Halo, saya mau sewa mobil 12 jam. Jenis: ... Tanggal: ...">Sewa Mobil</a>
     </div>
 
-    <div class="cols">
+    <div class="cols xs">
       <div class="card" data-a="left"><h3 style="color:var(--navy)">🎪 Event & Rombongan</h3><p class="note" style="margin:8px 0 14px">Outing kantor, study tour, gathering. Itinerary, transport, konsumsi & dokumentasi jadi satu paket.</p><a href="#" class="btn btn-gold wa" data-msg="Halo, saya mau penawaran paket rombongan/event. Peserta: ... Tanggal: ...">Minta Penawaran</a></div>
-      <div class="card" data-a="right"><h4 style="margin-top:0">Ketentuan</h4>
+      <div class="card" data-a="right"><details class="terms-d"><summary><h4 style="margin:0">Ketentuan</h4></summary>
         <ol class="terms">
           <li>Harga Normal Season; High Season ada tambahan.</li>
           <li>Berlaku untuk wisatawan domestik / KITAS / KIMS.</li>
@@ -460,7 +606,7 @@ footer a:hover{color:var(--gold2)}
           <li>Jadwal menyesuaikan kondisi lapangan.</li>
           <li>Tidak ada refund jika pembatalan dari peserta, force majeure, atau di luar kendali kami.</li>
           <li>Kami perantara tamu dengan transportasi/hotel; tidak bertanggung jawab atas delay, kehilangan bagasi, kecelakaan, atau bencana alam.</li>
-        </ol>
+        </ol></details>
       </div>
     </div>
   </div>
@@ -472,7 +618,7 @@ footer a:hover{color:var(--gold2)}
       <p>Pilih harga → pilih menu → isi jumlah. <b>Min. 25 pack.</b></p>
     </div>
     <div class="tierbar" id="tierbar"></div>
-    <div class="menus" id="menus"></div>
+    <span class="swipe" hidden>Geser untuk lihat menu ›</span><div class="menus" id="menus"></div>
     <div class="card order">
       <div><label class="note" style="font-weight:700">Menu dipilih</label><input id="cSel" readonly></div>
       <div><label class="note" style="font-weight:700">Jumlah pack</label><input id="cQty" type="number" min="25" value="25" inputmode="numeric"></div>
@@ -487,7 +633,7 @@ footer a:hover{color:var(--gold2)}
       <div><span class="pill">Buka 24 Jam</span><h2 class="serif">Happy Reflexology</h2></div>
       <p>Datang ke outlet atau panggil ke villa/hotel, <b>gratis transport</b>.</p>
     </div>
-    <div class="cols">
+    <span class="swipe" hidden>Geser ›</span><div class="cols xs">
       <div class="card mpk" data-a="up"><span class="pill">Paket 1</span><h3 style="margin-top:10px;color:var(--navy)">Full Badan</h3><div class="dur">⏱ 60 menit</div><div class="price">Rp 100.000</div><a style="margin-top:14px" href="#" class="btn btn-wa wa" data-msg="Halo Happy Reflexology, saya mau booking Paket 1 (60 menit, Rp 100.000). Jumlah orang: ... Jam: ... Lokasi: ...">Booking</a></div>
       <div class="card mpk best" data-a="up" style="--d:.1s"><span class="pill">Paket 2</span><h3 style="margin-top:10px;color:var(--navy)">Full Badan</h3><div class="dur">⏱ 90 menit</div><div class="price">Rp 150.000</div><a style="margin-top:14px" href="#" class="btn btn-wa wa" data-msg="Halo Happy Reflexology, saya mau booking Paket 2 (90 menit, Rp 150.000). Jumlah orang: ... Jam: ... Lokasi: ...">Booking</a></div>
       <div class="card mpk" data-a="up" style="--d:.2s"><span class="pill">Paket 3</span><h3 style="margin-top:10px;color:var(--navy)">Full Badan</h3><div class="dur">⏱ 200 menit</div><div class="price">Rp 200.000</div><a style="margin-top:14px" href="#" class="btn btn-wa wa" data-msg="Halo Happy Reflexology, saya mau booking Paket 3 (Rp 200.000). Jumlah orang: ... Jam: ... Lokasi: ...">Booking</a></div>
@@ -505,7 +651,7 @@ footer a:hover{color:var(--gold2)}
   <!-- TIKET -->
   <div class="panel" id="p-tiket">
     <div class="ptitle"><div><span class="pill">Tanpa Antre</span><h2 class="serif">Tiket Wisata Batu</h2></div><p>Harga sesuai tanggal & jumlah peserta.</p></div>
-    <div class="cols">
+    <span class="swipe" hidden>Geser ›</span><div class="cols xs">
       <div class="card ask" data-a="up"><div class="big">🍎</div><h3>Petik Apel</h3><p class="note">Petik apel langsung di kebun. Seru untuk keluarga.</p><span class="tbd">Tanya harga via WA</span><a href="#" class="btn btn-wa wa" data-msg="Halo, saya mau tanya harga Petik Apel. Tanggal: ... Jumlah orang: ...">Tanya Harga</a></div>
       <div class="card ask" data-a="up" style="--d:.1s"><div class="big">🚙</div><h3>Jeep Coban Talun</h3><p class="note">Offroad lewat hutan & sungai.</p><span class="tbd">Tanya harga via WA</span><a href="#" class="btn btn-wa wa" data-msg="Halo, saya mau tanya harga Jeep Offroad Coban Talun. Tanggal: ... Jumlah orang: ...">Tanya Harga</a></div>
       <div class="card ask" data-a="up" style="--d:.2s"><div class="big">🎡</div><h3>Objek Wisata Batu</h3><p class="note">Jatim Park, Museum Angkut, BLG, Santerra, dll.</p><span class="tbd">Tanya harga via WA</span><a href="#" class="btn btn-wa wa" data-msg="Halo, saya mau tanya tiket wisata Batu. Tempat: ... Tanggal: ... Jumlah orang: ...">Tanya Harga</a></div>
@@ -530,7 +676,7 @@ footer a:hover{color:var(--gold2)}
   <!-- SEWA -->
   <div class="panel" id="p-sewa">
     <div class="ptitle"><div><span class="pill">Ramah Semua Usia</span><h2 class="serif">Sewa Kursi Roda & Stroller</h2></div><p>Lansia & si kecil tetap nyaman keliling wisata.</p></div>
-    <div class="cols">
+    <span class="swipe" hidden>Geser ›</span><div class="cols xs">
       <div class="card ask" data-a="up"><div class="big">♿</div><h3>Kursi Roda Travelling</h3><p class="note">Ringan, mudah dibawa.</p><span class="tbd">Tanya harga via WA</span><a href="#" class="btn btn-wa wa" data-msg="Halo, saya mau sewa kursi roda. Tanggal: ... Berapa hari: ...">Tanya Harga</a></div>
       <div class="card ask" data-a="up" style="--d:.1s"><div class="big">👶</div><h3>Stroller</h3><p class="note">Untuk bayi & balita.</p><span class="tbd">Tanya harga via WA</span><a href="#" class="btn btn-wa wa" data-msg="Halo, saya mau sewa stroller. Tanggal: ... Berapa hari: ...">Tanya Harga</a></div>
     </div>
@@ -644,6 +790,7 @@ $("#trips").innerHTML=TRIPS.map((tr,k)=>`
     <ul class="pin">${tr.dest.map(d=>`<li style="background:rgba(255,255,255,.16)">${d}</li>`).join("")}</ul>
     <h4 style="color:#ffe7a3">Termasuk</h4>
     <ul class="chk">${[FAS[0],tr.hotel,...FAS.slice(1)].map(f=>`<li>${f}</li>`).join("")}</ul>
+    <p class="mini-inc">✓ ${tr.hotel} · transport · makan · tiket · jeep Bromo · driver guide</p>
   </div>
   <div class="card calc" data-a="right">
     <label for="pax-${tr.id}">Jumlah peserta</label>
